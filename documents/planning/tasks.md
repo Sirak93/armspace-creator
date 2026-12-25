@@ -5,7 +5,7 @@ Build steps for [decisions.md](decisions.md). This page and
 
 ## Where we are
 
-Steps 1 and 2 are done. Not deployed yet.
+Steps 1 and 2 are done and reviewed by the user. Next: Step 3. Not deployed yet.
 
 ## Step 1 — Copy and trim
 
@@ -24,8 +24,18 @@ Steps 1 and 2 are done. Not deployed yet.
 
 ## Step 3 — Launch
 
+In this order:
+
 - [x] `deploy-frontend.sh`, `.env.example`.
-- [ ] Pages project, domain, `pages.dev` redirect.
-- [ ] Link from the About section of `armspace.am`.
+- [ ] Link to `https://creator.armspace.am` in the About section of `armspace.am` (in the
+  `armspace` project, before its deploy).
+- [ ] User: `.env` from `.env.example`, with the token and ID of the Cloudflare account that has
+  `armspace.am`.
+- [ ] User: deploy `armspace.am` first, because this page links to it. Then run
+  `./deploy-frontend.sh` here; the first run creates the Pages project.
+- [ ] User: custom domain `creator.armspace.am` on the Pages project, and the project added to
+  the `pages_dev_redirects` list in Cloudflare.
+- [ ] Check the live page: three languages, links, `sudo` commands (also in Safari), 404 page,
+  link preview in Telegram.
 - [ ] Update `infrastructure.md` and `deploy.md` in `../homeserver`.
-- [ ] User: add the page to LinkedIn.
+- [ ] User: add `https://creator.armspace.am/en/` to LinkedIn.
