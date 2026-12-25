@@ -76,6 +76,15 @@ const DATA_HY = {
 
   projects: [
     {
+      name: "Armspace",
+      url: "https://armspace.am",
+      logo: "/images/projects/armspace.svg",
+      links: [],
+      status: "ակտիվ",
+      usedBy: null,
+      description: "Հավելվածների և խաղերի տուն Հայաստանից․ Armlytic-ը, TarBar-ը և Armstock-ը՝ մեկ տեղում։",
+    },
+    {
       name: "Armlytic",
       url: "https://armlytic.am",
       logo: "/images/projects/armlytic.svg",

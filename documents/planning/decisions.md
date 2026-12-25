@@ -34,9 +34,12 @@ it has its own rules for HR screening and stays off the armspace domains.
 |---|---|---|
 | `whoami` | About me | name, "Creator of armspace", contacts, short intro |
 | `cat story.md` | Story | why armspace exists |
-| `ls -l projects/` | Projects | Armlytic, TarBar, Armstock |
+| `ls -l projects/` | Projects | Armspace, Armlytic, TarBar, Armstock |
 | `cat next.md` | Coming next | free online tools, new games, new apps (not named yet) |
 | `neofetch` | armspace in short | creator, city, apps, games, languages |
+
+The word "armspace" in the intro links to `https://armspace.am`. Armspace is also the first
+project, with its own logo. Both sites launch together, so the links work from the first day.
 
 The interactive shell comes last. Education, languages and skills from `sirak-cv` are removed.
 

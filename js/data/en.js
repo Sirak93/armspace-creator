@@ -77,6 +77,15 @@ const DATA_EN = {
 
   projects: [
     {
+      name: "Armspace",
+      url: "https://armspace.am",
+      logo: "/images/projects/armspace.svg",
+      links: [],
+      status: "active",
+      usedBy: null,
+      description: "A home of apps and games from Armenia: Armlytic, TarBar and Armstock in one place.",
+    },
+    {
       name: "Armlytic",
       url: "https://armlytic.am",
       logo: "/images/projects/armlytic.svg",

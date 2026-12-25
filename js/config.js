@@ -31,6 +31,9 @@ const SITE_URL = "https://creator.armspace.am";
 const TRACKED_PROJECTS = ["Armlytic"];
 const UTM = { utm_source: "armspace-creator", utm_medium: "website" };
 
+// The word "armspace" in the intro links here.
+const ARMSPACE_URL = "https://armspace.am";
+
 // Opened by `sudo play tarbar`.
 const PLAY_COMMAND = "play tarbar";
 const PLAY_URL = "https://tarbar.armspace.am";

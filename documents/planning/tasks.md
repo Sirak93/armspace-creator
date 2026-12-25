@@ -1,7 +1,7 @@
 # armspace-creator — Tasks
 
-Build steps for [decisions.md](decisions.md). Only the link from
-`armspace.am` in Step 3 waits for the main page of `armspace`.
+Build steps for [decisions.md](decisions.md). This page and
+`armspace.am` launch together.
 
 ## Where we are
 

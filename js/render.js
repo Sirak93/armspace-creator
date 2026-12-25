@@ -40,7 +40,7 @@ function renderSummary(d, s) {
       ${SHOW_PORTRAIT ? '<pre class="portrait" aria-hidden="true" data-portrait></pre>' : ""}
     </div>
     <h2 class="std-heading">${esc(s.summary)}</h2>
-    <p class="summary"${LN}>${esc(d.summary)}</p>`;
+    <p class="summary"${LN}>${esc(d.summary).replace("armspace", a(ARMSPACE_URL, "armspace"))}</p>`;
 }
 
 const renderEmpty = (text) => `<p class="muted"${LN}># ${esc(text)}</p>`;
@@ -71,7 +71,7 @@ function renderProjects(d) {
     <article class="project" id="${projectId(p)}">
       <div class="row"${LN}>
         <h3>${a(projectHref(p), `<img class="logo-mini" src="${esc(p.logo)}" alt="" width="18" height="18" loading="lazy"><span>${esc(p.name)}<span class="slash">/</span></span><span class="ext" aria-hidden="true">↗</span>`, "dir")}</h3>
-        <span class="status"><span class="dot" aria-hidden="true">● </span><span class="k">${esc(d.ui.statusLabel)}:</span> ${esc(p.status)}<span class="muted"> · </span><span class="k">${esc(d.ui.usedByLabel)}:</span> ${esc(p.usedBy)}</span>
+        <span class="status"><span class="dot" aria-hidden="true">● </span><span class="k">${esc(d.ui.statusLabel)}:</span> ${esc(p.status)}${p.usedBy ? `<span class="muted"> · </span><span class="k">${esc(d.ui.usedByLabel)}:</span> ${esc(p.usedBy)}` : ""}</span>
       </div>
       ${a(projectHref(p), `
         <span class="preview-bar"><i></i><i></i><i></i><span>${esc(p.url.replace(/^https?:\/\//, ""))}</span></span>
