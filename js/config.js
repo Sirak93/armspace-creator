@@ -34,9 +34,13 @@ const UTM = { utm_source: "armspace-creator", utm_medium: "website" };
 // The word "armspace" in the intro links here.
 const ARMSPACE_URL = "https://armspace.am";
 
-// Opened by `sudo play tarbar`.
-const PLAY_COMMAND = "play tarbar";
-const PLAY_URL = "https://tarbar.armspace.am";
+// `sudo <command>` opens the address. Suggested as highlighted buttons in the shell.
+const SUDO_COMMANDS = [
+  { command: "play tarbar", name: "TarBar", url: "https://tarbar.armspace.am" },
+  { command: "use armlytic", name: "Armlytic", url: "https://app.armlytic.am/signup" },
+  { command: "review armlytic", name: "Armlytic", url: "https://armlytic.am" },
+  { command: "visit armspace", name: "Armspace", url: ARMSPACE_URL },
+];
 
 // Boot intro: full on the first visit, short (ASCII name only) on repeat visits.
 const INTRO = { lineDelay: 110, scrambleMs: 650, holdMs: 350, repeatScrambleMs: 300, repeatHoldMs: 100, fadeMs: 220 };
@@ -58,4 +62,4 @@ const CONTACTS = [
 ];
 
 // Clickable example commands under the interactive shell (typed out, then run).
-const SHELL_EXAMPLES = ["help", "contact", "theme darcula", `sudo ${PLAY_COMMAND}`];
+const SHELL_EXAMPLES = ["help", "contact", "theme darcula"];

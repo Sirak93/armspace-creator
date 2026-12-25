@@ -23,7 +23,7 @@ it has its own rules for HR screening and stays off the armspace domains.
 | terminal look, themes, boot intro | PDF files and the `[pdf]` link | own story, why armspace exists |
 | interactive shell | phone number | all public projects |
 | 3 languages | work history | what is coming next |
-| static page per language | `sudo hire sirak` | `sudo play tarbar` opens the game |
+| static page per language | `sudo hire sirak` | `sudo` commands open the projects |
 
 - Spendgrid and Serverpanel are not listed (owner only).
 - Contacts: email, Telegram and LinkedIn, the same as in `sirak-cv`. No GitHub link.
@@ -40,6 +40,16 @@ it has its own rules for HR screening and stays off the armspace domains.
 
 The word "armspace" in the intro links to `https://armspace.am`. Armspace is also the first
 project, with its own logo. Both sites launch together, so the links work from the first day.
+
+`sudo` commands in the shell, suggested as highlighted buttons. Each opens a new tab, or the
+same tab if the browser blocks it:
+
+| Command | Opens |
+|---|---|
+| `sudo play tarbar` | `tarbar.armspace.am` |
+| `sudo use armlytic` | `app.armlytic.am/signup` |
+| `sudo review armlytic` | `armlytic.am` |
+| `sudo visit armspace` | `armspace.am` |
 
 The interactive shell comes last. Education, languages and skills from `sirak-cv` are removed.
 

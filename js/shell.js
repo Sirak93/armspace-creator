@@ -1,5 +1,5 @@
 // Interactive terminal at the end of the page: help, navigation, lang, theme,
-// clear, and the `sudo play tarbar` easter egg. Output in the page language.
+// clear, and `sudo <command>`, which opens a project. Output in the page language.
 // Depends on app.js for: currentLang, setLang, setTheme, scrollToSection.
 
 const Shell = (() => {
@@ -63,19 +63,26 @@ const Shell = (() => {
     },
     exit: () => print(code(t().exit)),
     async sudo(args) {
-      if (args.join(" ").toLowerCase() !== PLAY_COMMAND) return print(esc(t().sudoDenied), "warn");
+      const target = SUDO_COMMANDS.find((c) => c.command === args.join(" ").toLowerCase());
+      if (!target) {
+        print(esc(t().sudoDenied), "warn");
+        return print(`${esc(t().try)} ${SUDO_COMMANDS.map((c) => `<code>sudo ${esc(c.command)}</code>`).join(", ")}`, "muted");
+      }
       print(`${esc(t().sudoPassword)} <span class="pw"></span>`);
       const pw = document.querySelectorAll(".shell-log .pw");
-      const target = pw[pw.length - 1];
+      const stars = pw[pw.length - 1];
       for (let i = 0; i < 8; i++) {
         await new Promise((r) => setTimeout(r, 90));
-        target.textContent += "*";
-        log[log.length - 1] = target.closest(".shell-out").outerHTML;
+        stars.textContent += "*";
+        log[log.length - 1] = stars.closest(".shell-out").outerHTML;
       }
-      print(`<span class="accent">[ok]</span> ${esc(t().sudoGranted)}`);
+      print(`<span class="accent">[ok]</span> ${esc(fill(t().sudoGranted, { name: target.name }))}`);
       Confetti.burst();
-      // Same tab: browsers can block a new tab opened after a delay.
-      setTimeout(() => { location.href = PLAY_URL; }, 1300);
+      await new Promise((r) => setTimeout(r, 1300));
+      const url = projectHref(target);
+      const tab = window.open(url, "_blank");
+      if (tab) tab.opener = null;
+      else location.href = url; // the browser blocked a new tab opened after a delay
     },
   };
 
@@ -93,8 +100,8 @@ const Shell = (() => {
     print(`<span class="prompt">${esc(PROMPT)}</span> ${esc(raw)}`, "echo");
     const [cmd, ...args] = raw.split(/\s+/);
     const fn = COMMANDS[cmd.toLowerCase()];
-    if (fn) fn(args);
-    else print(code(fill(t().notFound, { cmd })), "muted");
+    if (fn) return fn(args);
+    print(code(fill(t().notFound, { cmd })), "muted");
   }
 
   function complete(value) {
@@ -121,7 +128,7 @@ const Shell = (() => {
       if (!e.target.closest("a, button, input") && !getSelection().toString()) input.focus();
     });
     // Example chips: type the command out like a person, then run it.
-    document.querySelector(".shell-chips").addEventListener("click", async (e) => {
+    document.querySelector(".shell-suggest").addEventListener("click", async (e) => {
       const chip = e.target.closest("[data-cmd]");
       if (!chip || typing) return;
       typing = true;
@@ -134,7 +141,7 @@ const Shell = (() => {
       }
       await new Promise((r) => setTimeout(r, reduced ? 0 : 180));
       input.value = "";
-      run(cmd);
+      await run(cmd);
       typing = false;
       // Keep the keyboard closed on touch screens.
       if (window.matchMedia("(hover: hover)").matches) input.focus({ preventScroll: true });

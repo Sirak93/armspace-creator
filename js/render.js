@@ -58,7 +58,7 @@ function renderNext(d) {
 // Anchor of a project on the page, e.g. "project-armlytic". Names are the same in every language.
 const projectId = (p) => `project-${p.name.toLowerCase()}`;
 
-// Project address for href: with UTM tags if the project is in TRACKED_PROJECTS.
+// Address of a project or a sudo command for href: with UTM tags if the project is in TRACKED_PROJECTS.
 function projectHref(p) {
   if (!TRACKED_PROJECTS.includes(p.name)) return p.url;
   const url = new URL(p.url);
@@ -121,7 +121,9 @@ function renderPage(lang) {
       <div class="out">${SECTION_BODIES[sec.id](d, s)}</div>
     </section>`).join("");
   // Interactive shell: its own pane, a blinking block cursor, and clickable example commands.
-  const chips = SHELL_EXAMPLES.map((c) => `<button type="button" class="chip" data-cmd="${esc(c)}">${esc(c)}</button>`).join("");
+  const chip = (c, cls = "") => `<button type="button" class="chip${cls}" data-cmd="${esc(c)}">${esc(c)}</button>`;
+  const sudoChips = SUDO_COMMANDS.map((c) => chip(`sudo ${c.command}`, " chip-sudo")).join("");
+  const chips = SHELL_EXAMPLES.map((c) => chip(c)).join("");
   const shell = `
     <div class="shell no-print" id="shell">
       <div class="shell-bar" aria-hidden="true"><span class="live-dot"></span>${esc(d.ui.shell.title)}</div>
@@ -134,7 +136,10 @@ function renderPage(lang) {
             <span class="shell-cursor" aria-hidden="true"></span>
           </span>
         </form>
-        <p class="shell-chips"><span class="muted">${esc(d.ui.shell.try)}</span> ${chips}</p>
+        <div class="shell-suggest">
+          <p class="shell-chips"><span class="muted">${esc(d.ui.shell.openProject)}</span> ${sudoChips}</p>
+          <p class="shell-chips"><span class="muted">${esc(d.ui.shell.try)}</span> ${chips}</p>
+        </div>
         <p class="muted shell-hint">${esc(d.ui.shell.hint).replace(/`([^`]+)`/g, "<code>$1</code>")}</p>
       </div>
     </div>`;
