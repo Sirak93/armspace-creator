@@ -173,7 +173,7 @@ function renderJsonLd(lang, pageUrl) {
     url: pageUrl,
     email: find("email")?.url,
     address: { "@type": "PostalAddress", addressLocality: d.ui.city, addressCountry: "AM" },
-    sameAs: ["github", "linkedin", "telegram"].map((t) => find(t)?.url).filter(Boolean),
+    sameAs: ["linkedin", "telegram"].map((t) => find(t)?.url).filter(Boolean),
   };
   return JSON.stringify(data).replace(/</g, "\\u003c");
 }

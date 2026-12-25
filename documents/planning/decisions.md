@@ -26,7 +26,7 @@ it has its own rules for HR screening and stays off the armspace domains.
 | static page per language | `sudo hire sirak` | `sudo play tarbar` opens the game |
 
 - Spendgrid and Serverpanel are not listed (owner only).
-- Contacts: email, GitHub, Telegram and LinkedIn, the same as in `sirak-cv`.
+- Contacts: email, Telegram and LinkedIn, the same as in `sirak-cv`. No GitHub link.
 
 ### Page sections
 

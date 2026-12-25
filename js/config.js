@@ -50,7 +50,6 @@ const DEFAULT_LANG = "hy";
 // Contact links, same in every language. Labels are what's shown on the page.
 const CONTACTS = [
   { type: "email", label: "sirak.grigoryan.1993@gmail.com", url: "mailto:sirak.grigoryan.1993@gmail.com" },
-  { type: "github", label: "github.com/Sirak93", url: "https://github.com/Sirak93" },
   { type: "telegram", label: "@sirogrig", url: "https://t.me/sirogrig" },
   { type: "linkedin", label: "linkedin.com/in/sirak-grigoryan-78a047204", url: "https://www.linkedin.com/in/sirak-grigoryan-78a047204/" },
 ];
