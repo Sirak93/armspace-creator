@@ -2,7 +2,6 @@
 
 Build steps for [decisions.md](decisions.md). Only the link from
 `armspace.am` in Step 3 waits for the main page of `armspace`.
-The open points in `decisions.md` are asked before the step that needs them.
 
 ## Where we are
 

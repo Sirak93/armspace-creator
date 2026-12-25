@@ -56,6 +56,8 @@ The interactive shell comes last. Education, languages and skills from `sirak-cv
   hand from the Mac with `deploy-frontend.sh`.
 - The `*.pages.dev` address redirects to the real site.
 
-## Open
+## 5. Analytics
 
-- Google Analytics: wanted here too or not.
+- No Google Analytics here, so no cookies and no cookie notice.
+- Links to Armlytic carry UTM tags (`UTM` in `js/config.js`), so its own analytics shows the
+  visits from this page.
