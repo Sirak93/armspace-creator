@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Սիրակ Գրիգորյան — armspace</title>
+  <meta name="description" content="armspace">
+  <meta property="og:title" content="Սիրակ Գրիգորյան — armspace">
+  <meta property="og:description" content="armspace">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://creator.armspace.am/">
+  <meta name="theme-color" content="#0d1117">
+  <!--build:head-->
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/JetBrainsMono-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+  <script>
+    // Before first paint: hide lines that will stream in, and hide the page until the intro covers it.
+    (function () {
+      var d = document.documentElement;
+      try { d.dataset.theme = localStorage.getItem("creator-theme") || "github"; } catch (e) {}
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      d.classList.add("anim", "intro-pending");
+      setTimeout(function () { d.classList.remove("intro-pending"); }, 3000); // safety net
+    })();
+  </script>
+  <!-- Order matters: config, data, rendering, effects, then app. -->
+  <script src="/js/config.js" defer></script>
+  <script src="/js/data/en.js" defer></script>
+  <script src="/js/data/hy.js" defer></script>
+  <script src="/js/data/ru.js" defer></script>
+  <script src="/js/render.js" defer></script>
+  <script src="/js/ascii.js" defer></script>
+  <script src="/js/terminal.js" defer></script>
+  <script src="/js/intro.js" defer></script>
+  <script src="/js/shell.js" defer></script>
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <div class="window">
+    <header class="titlebar no-print">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="path" id="tb-path">sirak@armspace: ~/armspace-creator</span>
+      <nav class="lang" aria-label="Language">
+        <span class="flag" aria-hidden="true">--lang=</span>
+        <button type="button" data-lang="hy" lang="hy">hy</button><span class="sep" aria-hidden="true">|</span><button type="button" data-lang="ru" lang="ru">ru</button><span class="sep" aria-hidden="true">|</span><button type="button" data-lang="en" lang="en">en</button>
+      </nav>
+      <button type="button" class="theme-btn" id="theme" title="Theme">[github]</button>
+    </header>
+
+    <nav class="tree no-print" aria-label="Sections"></nav>
+
+    <!-- Filled by js/app.js; scripts/build.mjs pre-fills it for each language. -->
+    <main id="page" class="term"><!--build:page--></main>
+
+    <footer class="statusbar no-print" aria-hidden="true">
+      <span class="mode" id="sb-mode">NORMAL</span>
+      <span class="file" id="sb-file">whoami</span>
+      <span class="grow"></span>
+      <span class="pct" id="sb-pct">0%</span>
+      <span class="branch">git:main</span>
+      <span class="clock" id="sb-time"></span>
+    </footer>
+  </div>
+</body>
+</html>

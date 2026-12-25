@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- Template for the "not found" page. scripts/build.mjs fills the double-brace markers and
+     writes one per language; Cloudflare Pages serves the closest one (/ru/x → /ru/404.html). -->
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — {{name}}</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem("creator-theme") || "github"; } catch (e) {}</script>
+</head>
+<body class="nf">
+  <div class="window">
+    <header class="titlebar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="path">{{host}}: 404</span>
+      <nav class="lang" aria-label="Language"><span class="flag" aria-hidden="true">--lang=</span>{{langs}}</nav>
+    </header>
+    <main class="term">
+      <p class="cmd"><span class="prompt">{{prompt}}</span> cd <span data-path>???</span></p>
+      <div class="out">
+        <p class="nf-err">bash: cd: <span data-path>???</span>: No such file or directory</p>
+        <h1 class="name">404</h1>
+        <p>{{message}}</p>
+      </div>
+      <p class="cmd nf-home"><span class="prompt">{{prompt}}</span> <a href="{{home}}">cd ~</a><span class="nf-cursor" aria-hidden="true"></span></p>
+      <p class="muted"><a href="{{home}}">← {{back}}</a></p>
+    </main>
+  </div>
+  <script>
+    // Show the address that was asked for (as text, never as HTML).
+    (function () {
+      var p = location.pathname;
+      try { p = decodeURIComponent(p); } catch (e) {}
+      if (p.length > 60) p = p.slice(0, 59) + "…";
+      document.querySelectorAll("[data-path]").forEach(function (el) { el.textContent = p; });
+    })();
+  </script>
+</body>
+</html>

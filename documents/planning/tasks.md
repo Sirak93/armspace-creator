@@ -1,28 +1,32 @@
 # armspace-creator — Tasks
 
-Build steps for [decisions.md](decisions.md). Starts after the main page of `armspace`.
+Build steps for [decisions.md](decisions.md). Only the link from
+`armspace.am` in Step 3 waits for the main page of `armspace`.
 The open points in `decisions.md` are asked before the step that needs them.
 
 ## Where we are
 
-Planning files are ready. No code yet.
+Step 1 is done. Step 2 waits for the story and the "coming next" list from the user; both
+sections show an empty state until then. Not deployed yet.
 
 ## Step 1 — Copy and trim
 
-- [ ] Copy the page, styles, scripts, fonts and build from `../sirak-cv`.
-- [ ] Remove the PDF parts, phone, work history and `sudo hire sirak`.
-- [ ] Change names, addresses and storage keys from `cv` to this project.
-- [ ] Commands in `CLAUDE.md` and `README.md`.
+- [x] Copy the page, styles, scripts, fonts and build from `../sirak-cv`.
+- [x] Remove the PDF parts, phone, work history and `sudo hire sirak`.
+- [x] Change names, addresses and storage keys from `cv` to this project.
+- [x] Commands in `CLAUDE.md` and `README.md`.
 
 ## Step 2 — Content
 
-- [ ] Story, projects, what is coming next, contact, in hy, ru and en.
-- [ ] `sudo play tarbar` opens TarBar.
-- [ ] Titles, descriptions, structured data and link preview images.
+- [x] Intro, projects and contact, in hy, ru and en.
+- [ ] Story and what is coming next, in hy, ru and en (`story` and `next` in `js/data/`).
+- [x] `sudo play tarbar` opens TarBar.
+- [x] Titles, descriptions, structured data and link preview images.
 
 ## Step 3 — Launch
 
-- [ ] `deploy-frontend.sh`, `.env.example`, Pages project, domain, `pages.dev` redirect.
+- [x] `deploy-frontend.sh`, `.env.example`.
+- [ ] Pages project, domain, `pages.dev` redirect.
 - [ ] Link from the About section of `armspace.am`.
 - [ ] Update `infrastructure.md` and `deploy.md` in `../homeserver`.
 - [ ] User: add the page to LinkedIn.

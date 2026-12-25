@@ -9,6 +9,9 @@ Agreed on 2026-12-25. Build steps are in [tasks.md](tasks.md).
   it may be added as a personal website next to one of the products.
 - LinkedIn visitors can be recruiters, so projects are presented as solo-built personal
   products.
+- The voice is a creator's, not a developer's: "Creator of armspace". No technology lists, no
+  years of experience, no skills. Projects say in simple words what they are and who they
+  are for.
 
 ## 2. Relation to `sirak-cv`
 
@@ -23,11 +26,27 @@ it has its own rules for HR screening and stays off the armspace domains.
 | static page per language | `sudo hire sirak` | `sudo play tarbar` opens the game |
 
 - Spendgrid and Serverpanel are not listed (owner only).
+- Contacts: email, GitHub, Telegram and LinkedIn, the same as in `sirak-cv`.
+
+### Page sections
+
+| Command | Section | Content |
+|---|---|---|
+| `whoami` | About me | name, "Creator of armspace", contacts, short intro |
+| `cat story.md` | Story | why armspace exists; an empty state until the text is ready |
+| `ls -l projects/` | Projects | Armlytic, TarBar, Armstock |
+| `cat next.md` | Coming next | a list; an empty state until it is ready |
+| `neofetch` | armspace in short | creator, city, apps, games, languages |
+
+The interactive shell comes last. Education, languages and skills from `sirak-cv` are removed.
 
 ## 3. Technology and languages
 
 - Plain HTML/CSS/JS with the build script from `sirak-cv`. No frameworks, no npm packages.
 - Armenian, Russian and English for every text; shell commands stay in English.
+- Armenian is the default at `/`; the others are at `/ru/` and `/en/`. Only the
+  address decides, as in `armlytic-public`: `/` always opens in Armenian, with no switch by
+  browser language or by an earlier choice. On LinkedIn, share the `/en/` link.
 - Armenian texts follow [ARMENIAN_RULES.md](../ARMENIAN_RULES.md).
 - Repo: `github.com/Sirak93/armspace-creator`, branch `main`.
 
@@ -39,7 +58,5 @@ it has its own rules for HR screening and stays off the armspace domains.
 
 ## Open
 
-- Default language at `/` (`sirak-cv` uses English).
 - The story text and the "coming next" list: from the user.
-- Contact: which email or Telegram to show.
 - Google Analytics: wanted here too or not.

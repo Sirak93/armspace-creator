@@ -14,7 +14,15 @@ Cloudflare Pages. Languages: hy, ru, en.
 
 `../sirak-cv` is a separate project: read and copy from it, never change it from here.
 
-_Commands: to be filled in when the code is copied._
+Commands (plain Node, no install):
+
+- `node scripts/check-data.mjs`: checks that the three language files match.
+- `node scripts/build.mjs`: runs that check and builds `dist/`.
+- `node --check <file>`: the lint step for a changed script.
+- `python3 -m http.server <free port> --directory dist`: local preview.
+- `node scripts/og.mjs`: redraws the link preview images (needs local Chrome). Run it when
+  the name, role, projects, location or `SITE_URL` change.
+- `./deploy-frontend.sh`: deploys to Cloudflare Pages. Only the user runs it.
 
 ## Validation
 
