@@ -33,7 +33,7 @@ it has its own rules for HR screening and stays off the armspace domains.
 | Command | Section | Content |
 |---|---|---|
 | `whoami` | About me | name, "Creator of armspace", contacts, short intro |
-| `cat story.md` | Story | why armspace exists; an empty state until the text is ready |
+| `cat story.md` | Story | why armspace exists |
 | `ls -l projects/` | Projects | Armlytic, TarBar, Armstock |
 | `cat next.md` | Coming next | a list; an empty state until it is ready |
 | `neofetch` | armspace in short | creator, city, apps, games, languages |
@@ -58,5 +58,5 @@ The interactive shell comes last. Education, languages and skills from `sirak-cv
 
 ## Open
 
-- The story text and the "coming next" list: from the user.
+- The "coming next" list: from the user.
 - Google Analytics: wanted here too or not.

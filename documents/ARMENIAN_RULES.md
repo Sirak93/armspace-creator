@@ -54,6 +54,8 @@ a short example, in the same change.
 
 ## Punctuation
 
+- **No comma before «և» when one «երբ» covers both parts:** «երբ գաղափարը դառնում է իրական և
+  մարդիկ սկսում են օգտվել դրանից», not «…իրական, և մարդիկ…».
 - **Full stop is «։»**, never a Latin «.» or «:».
 - **The question mark «՞» sits on the word the question is about**, on its last vowel, not
   at the end of the sentence: «Ի՞նչ է NPS-ը», «Որքանո՞վ եք գոհ», «Գո՞հ էիք».
@@ -72,6 +74,10 @@ a short example, in the same change.
 
 ## Words
 
+- **No «բաներ» for "things" you make:** name them: «ստեղծել հավելվածներ և խաղեր», not
+  «ստեղծել բաներ».
+- **Goods are counted, not the warehouse:** «վարել պահեստի հաշվառումը», not «հաշվառել
+  պահեստը».
 - **Armenian words before loanwords** where a good one exists: «սահմանաչափ», not «լիմիտ».
 - **A score someone picked is «պատասխանել», not «տվել»:** «25 մարդ պատասխանել է 9 կամ 10»,
   not «25 մարդ տվել է 9 կամ 10».

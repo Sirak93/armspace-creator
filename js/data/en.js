@@ -68,7 +68,12 @@ const DATA_EN = {
   summary: "Hi, I'm Sirak. armspace is where I turn my ideas into real things: apps that help people work, and games to play for fun.",
 
   // Paragraphs of the story.
-  story: [],
+  story: [
+    "armspace started with a simple wish: to make apps and games that people really need.",
+    "I studied physics and mathematics, then moved into programming. What I love most is the moment when an idea becomes real and people start using it.",
+    "That's how Armlytic, Armstock and TarBar came about: one helps businesses listen to their customers and improve, another keeps track of stock, and the third is simply a fun game.",
+    "armspace is the place where all of this comes together, and where my next ideas will appear.",
+  ],
 
   projects: [
     {

@@ -6,8 +6,8 @@ The open points in `decisions.md` are asked before the step that needs them.
 
 ## Where we are
 
-Step 1 is done. Step 2 waits for the story and the "coming next" list from the user; both
-sections show an empty state until then. Not deployed yet.
+Step 1 is done. Step 2 waits for the "coming next" list from the user; that section
+shows an empty state until then. Not deployed yet.
 
 ## Step 1 — Copy and trim
 
@@ -19,7 +19,9 @@ sections show an empty state until then. Not deployed yet.
 ## Step 2 — Content
 
 - [x] Intro, projects and contact, in hy, ru and en.
-- [ ] Story and what is coming next, in hy, ru and en (`story` and `next` in `js/data/`).
+- [x] Story, in hy, ru and en.
+- [ ] What is coming next (`next` in `js/data/`). Armenian first: the user reviews it, then ru
+  and en are written to match.
 - [x] `sudo play tarbar` opens TarBar.
 - [x] Titles, descriptions, structured data and link preview images.
 
