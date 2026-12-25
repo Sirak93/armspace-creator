@@ -105,7 +105,11 @@ const DATA_HY = {
   ],
 
   // Lines of the "coming next" list.
-  next: [],
+  next: [
+    "Անվճար առցանց գործիքներ",
+    "Նոր խաղեր",
+    "Նոր հավելվածներ, որոնց մասին դեռ վաղ է խոսել",
+  ],
 
   // Rows of the neofetch card.
   about: [

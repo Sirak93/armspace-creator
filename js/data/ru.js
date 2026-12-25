@@ -105,7 +105,11 @@ const DATA_RU = {
   ],
 
   // Lines of the "coming next" list.
-  next: [],
+  next: [
+    "Бесплатные онлайн-инструменты",
+    "Новые игры",
+    "Новые приложения, о которых пока рано говорить",
+  ],
 
   // Rows of the neofetch card.
   about: [

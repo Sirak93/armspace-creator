@@ -35,7 +35,7 @@ it has its own rules for HR screening and stays off the armspace domains.
 | `whoami` | About me | name, "Creator of armspace", contacts, short intro |
 | `cat story.md` | Story | why armspace exists |
 | `ls -l projects/` | Projects | Armlytic, TarBar, Armstock |
-| `cat next.md` | Coming next | a list; an empty state until it is ready |
+| `cat next.md` | Coming next | free online tools, new games, new apps (not named yet) |
 | `neofetch` | armspace in short | creator, city, apps, games, languages |
 
 The interactive shell comes last. Education, languages and skills from `sirak-cv` are removed.
@@ -58,5 +58,4 @@ The interactive shell comes last. Education, languages and skills from `sirak-cv
 
 ## Open
 
-- The "coming next" list: from the user.
 - Google Analytics: wanted here too or not.
